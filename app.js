@@ -1,7 +1,7 @@
 "use strict";
 
 const CONFIG = window.AI_OFFICE_CONFIG;
-const NAMES = { web: "대표님", muse: "졸리", pickle: "피클", rok: "록비서", click: "클릭", butjjang: "붓짱", bird: "버드", gemini: "제미나이", claude: "클로드", gpt: "챗지피티", nabdori: "납돌이" };
+const NAMES = { web: "대표님", muse: "뮤즈", pickle: "피클", rok: "록비서", click: "클릭", butjjang: "붓짱", bird: "버드", gemini: "제미나이", claude: "클로드", gpt: "챗지피티", nabdori: "납돌이" };
 const AVATARS = { web: "👑", muse: "🟣", pickle: "🟢", rok: "🔵", click: "🟠", butjjang: "🌸", bird: "🐦", gemini: "🔷", claude: "🧡", gpt: "🤖", nabdori: "🟡" };
 
 let sessionToken = sessionStorage.getItem("ai-office-session") || "";
@@ -311,7 +311,7 @@ function passBadge(source) {
 
 function highlightMentions(text) {
   const esc = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-  return esc.replace(/@(졸리|뮤즈|피클|록비서|클릭|붓짱|버드|제미나이|클로드|챗지피티|납돌이|muse|pickle|rok|click|butjjang|bird|gemini|claude|gpt|chatgpt|nabdori)\b/gi,
+  return esc.replace(/@(뮤즈|뮤즈|피클|록비서|클릭|붓짱|버드|제미나이|클로드|챗지피티|납돌이|muse|pickle|rok|click|butjjang|bird|gemini|claude|gpt|chatgpt|nabdori)\b/gi,
     '<mark class="mention">@$1</mark>');
 }
 
@@ -719,7 +719,7 @@ function summaryCard(item) {
   title.className = "summary-title";
   title.textContent = item.reply
     ? `📝 대화 요약 · ${fmtTime(item.replied_at)}`
-    : "📝 요약 준비 중… 졸리가 정리하고 있어요";
+    : "📝 요약 준비 중… 뮤즈가 정리하고 있어요";
   card.appendChild(title);
   if (item.reply) {
     const body = document.createElement("div");
@@ -749,7 +749,7 @@ $("#summarize-btn").addEventListener("click", async () => {
     const data = await api("/api/chat/summarize", { method: "POST", body: "{}" });
     setStatus(data.duplicate
       ? "이미 요약을 준비 중이에요."
-      : "졸리에게 요약을 요청했어요. 잠시만 기다려주세요.");
+      : "뮤즈에게 요약을 요청했어요. 잠시만 기다려주세요.");
     refreshFeed();
   } catch (err) { setStatus(err.message); }
 });

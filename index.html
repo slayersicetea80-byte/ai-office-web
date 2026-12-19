@@ -14,7 +14,7 @@
 <body>
 
 <div id="login-gate">
-  <h1><span class="title-logos" aria-label="피클, 졸리, 그록봇"><img src="logo-pickle.png?v=2" alt="피클" title="피클"><img src="logo-muse-jolly.png" alt="졸리" title="졸리"><img src="logo-grokbot.png?v=3" alt="그록봇" title="그록봇"></span> AI 비서실</h1>
+  <h1><span class="title-logos" aria-label="피클, 뮤즈, 그록봇"><img src="logo-pickle.png?v=2" alt="피클" title="피클"><img src="logo-muse-jolly.png" alt="뮤즈" title="뮤즈"><img src="logo-grokbot.png?v=3" alt="그록봇" title="그록봇"></span> AI 비서실</h1>
   <p>대표님과 열 비서가 모이는 방입니다.</p>
   <div id="google-btn"></div>
   <p id="login-error" class="error"></p>
@@ -27,7 +27,7 @@
 
 <div id="room" hidden>
   <header>
-    <h1><span class="title-logos" aria-label="피클, 졸리, 그록봇"><img src="logo-pickle.png?v=2" alt="피클" title="피클"><img src="logo-muse-jolly.png" alt="졸리" title="졸리"><img src="logo-grokbot.png?v=3" alt="그록봇" title="그록봇"></span> AI 비서실</h1>
+    <h1><span class="title-logos" aria-label="피클, 뮤즈, 그록봇"><img src="logo-pickle.png?v=2" alt="피클" title="피클"><img src="logo-muse-jolly.png" alt="뮤즈" title="뮤즈"><img src="logo-grokbot.png?v=3" alt="그록봇" title="그록봇"></span> AI 비서실</h1>
     <span id="who"></span>
     <button id="logout" type="button">로그아웃</button>
   </header>
@@ -103,15 +103,15 @@
         <button type="submit" id="agenda-add">안건 추가·열기</button>
         <div id="agenda-invite-row" aria-label="안건에 초대할 비서">
           <span class="label">초대</span>
-          <button type="button" class="invite-chip" data-agent="muse">졸리</button>
+          <button type="button" class="invite-chip" data-agent="muse">뮤즈</button>
           <button type="button" class="invite-chip on" data-agent="pickle">피클</button>
           <button type="button" class="invite-chip" data-agent="rok">록비서</button>
           <button type="button" class="invite-chip" data-agent="click">클릭</button>
           <button type="button" class="invite-chip" data-agent="butjjang">붓짱</button>
           <button type="button" class="invite-chip" data-agent="bird">버드</button>
           <button type="button" class="invite-chip" data-agent="gemini">제미나이</button>
-          <button type="button" class="invite-chip" data-agent="claude">클로드</button>
-          <button type="button" class="invite-chip" data-agent="gpt">챗지피티</button>
+          <button type="button" class="invite-chip on" data-agent="claude">클로드</button>
+          <button type="button" class="invite-chip on" data-agent="gpt">챗지피티</button>
           <button type="button" class="invite-chip" data-agent="nabdori">납돌이</button>
         </div>
       </form>
@@ -125,21 +125,21 @@
   <section id="controls">
     <div class="row" id="participant-row" aria-label="참가 비서 선택">
       <span class="label">참가</span>
-      <button type="button" class="toggle muse on" data-agent="muse">졸리</button>
+      <button type="button" class="toggle muse on" data-agent="muse">뮤즈</button>
       <button type="button" class="toggle pickle on" data-agent="pickle">피클</button>
       <button type="button" class="toggle rok on" data-agent="rok">록비서</button>
       <button type="button" class="toggle click" data-agent="click">클릭</button>
       <button type="button" class="toggle butjjang" data-agent="butjjang">붓짱</button>
       <button type="button" class="toggle bird" data-agent="bird">버드</button>
       <button type="button" class="toggle gemini" data-agent="gemini">제미나이</button>
-      <button type="button" class="toggle claude" data-agent="claude">클로드</button>
-      <button type="button" class="toggle gpt" data-agent="gpt">챗지피티</button>
+      <button type="button" class="toggle claude on" data-agent="claude">클로드</button>
+      <button type="button" class="toggle gpt on" data-agent="gpt">챗지피티</button>
       <button type="button" class="toggle nabdori" data-agent="nabdori">납돌이</button>
     </div>
     <div class="row" aria-label="대화 방식">
       <span class="label">방식</span>
       <button type="button" id="mode-meeting" class="mode on">🤝 전체 회의</button>
-      <button type="button" class="mode one-on-one" data-agent="muse">졸리 1:1</button>
+      <button type="button" class="mode one-on-one" data-agent="muse">뮤즈 1:1</button>
       <button type="button" class="mode one-on-one" data-agent="pickle">피클 1:1</button>
       <button type="button" class="mode one-on-one" data-agent="rok">록비서 1:1</button>
       <button type="button" class="mode one-on-one" data-agent="click">클릭 1:1</button>
